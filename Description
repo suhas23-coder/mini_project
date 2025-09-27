@@ -1,0 +1,8 @@
+Title: Data Analytics on User Preferences in Online food Delivery Platforms
+
+Overview
+This project analyzes user preferences in online food delivery platforms such as Swiggy and Zomato to understand the factors influencing customer satisfaction and ordering 
+behavior. Using survey-based data, the study explores key parameters including delivery time, pricing, discounts, food quality, app usability, and customer support to identify 
+which attributes most strongly affect user loyalty and decision-making. The collected data was cleaned, visualized, and interpreted using Python-based data analysis techniques 
+to uncover actionable insights for food delivery services. The findings help determine customer expectations and provide recommendations for improving user experience in 
+competitive food delivery markets.
